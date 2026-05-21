@@ -1,4 +1,5 @@
-## Hi there 👋
+<!-- ## Hi there 👋 -->
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/A0A71TT8RW)
 
 <!--
 **adityakamath/adityakamath** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
